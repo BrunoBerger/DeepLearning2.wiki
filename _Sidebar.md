@@ -1,4 +1,4 @@
-# Contents of the Wiki
+# Content
 * [Home][home]
 * [Related Works][related]
 * [Requirements][req]
