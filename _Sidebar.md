@@ -1,4 +1,4 @@
-# My menu
+# Contents of the Wiki
 * [Home][home]
 * [Related Works][related]
 * [Requirements][req]
