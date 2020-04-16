@@ -1,6 +1,5 @@
 #  Content
-***
-* [Home][home]
+* [Home][home]***
 * [Related Works][related]
 * [Requirements][req]
 * [Concept][concept]
