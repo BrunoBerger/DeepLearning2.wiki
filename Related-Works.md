@@ -7,7 +7,7 @@ They did..
 
 <img src=https://miro.medium.com/max/2000/1*PAD2R94Aay6UFvoYcb5jFQ.png alt="drawing" width="600"/>
 
-
+***
 
 also 
 https://www.groundai.com/project/automatic-discovery-and-geotagging-of-objects-from-street-view-imagery/
