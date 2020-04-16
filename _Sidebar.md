@@ -1,4 +1,6 @@
 # My menu
-* [Home]: https://github.com/BrunoBerger/DeepLearning2/wiki
+* [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
+
+[home]: https://github.com/BrunoBerger/DeepLearning2/wiki
