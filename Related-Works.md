@@ -42,3 +42,8 @@ The researchers from Wuhan University tried to mitigate the problems that arise 
 <img src=https://www.researchgate.net/publication/334551727/figure/fig7/AS:782177398714371@1563497032368/Some-small-vehicle-detection-results-using-YOLOv3.png width="600"/>
 
 https://www.researchgate.net/publication/334551727_Detection_Tracking_and_Geolocation_of_Moving_Vehicle_from_UAV_Using_Monocular_Camera
+
+***
+4. Conclusion <a name="conq"></a>
+
+(what I will try to use in my project)
