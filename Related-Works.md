@@ -14,16 +14,22 @@ to detect signs on roads.
 This could be a cost-effective way to do asset-management or damage-assessment.
 
 The main difference is of course the lack of real-time operation.
-But the methods used to enhance the sign detection could also be applied in a projekt like mine.
+But the methods used to enhance the sign detection could also be applied in a project like mine.
 
 https://medium.com/geoai/road-feature-detection-geotagging-600ea03f9a8
 
 ***
 2. Geotagging of Objects from Street View Imagery <a name="automaticDiscovery"></a>
 
-The mans from
+The researchers Vladimir A. Krylov, Eamonn Kenny and Rozenn Dahyot of the Trinity College in Dublin
+had a similar project.
+
+They put a large focus on calculating the exact position of a detected object, 
+by using images from different angles.
+Their triangulation method achieved higher precision than the usual method.
 
 <img src=https://storage.googleapis.com/groundai-web-prod/media/users/user_14/project_7093/images/images/rathM6.png alt="drawing" width="600"/>
 
+This is again not in real time, but nonetheless potentially usefull for real-time-operation.
+
 https://www.groundai.com/project/automatic-discovery-and-geotagging-of-objects-from-street-view-imagery/
-they
