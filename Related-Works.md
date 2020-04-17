@@ -1,6 +1,6 @@
 These are a few project from other people, with a similar goal as mine.
 ***
-1. 
+1. <a name="geoai"></a>
 
 https://medium.com/geoai/road-feature-detection-geotagging-600ea03f9a8
 
@@ -16,7 +16,7 @@ This could be a cost-effective way to do asset-management or damage-assessment.
 <img src=https://miro.medium.com/max/2000/1*c3_VrAcMiaZplka4KRHgcQ.png alt="drawing" width="600"/>
 
 ***
-
+2. <a name="automaticDiscovery"></a>
 also 
 https://www.groundai.com/project/automatic-discovery-and-geotagging-of-objects-from-street-view-imagery/
 they
