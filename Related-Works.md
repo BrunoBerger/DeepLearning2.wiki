@@ -1,12 +1,19 @@
 These are a few project from other people, with a similar goal as mine.
 ***
+1. 
 
-Here David Yu, Hayley Miller
 https://medium.com/geoai/road-feature-detection-geotagging-600ea03f9a8
 
-They did..
+In 2019 David Yu and Hayley Miller took a look at how to automaticly 
+detect and categorise road features.
 
-<img src=https://miro.medium.com/max/2000/1*PAD2R94Aay6UFvoYcb5jFQ.png alt="drawing" width="600"/>
+They used existing videos and images from Mobile Mapping Systems[MMS], 
+like Google Street View or Open Street Map,
+to detect signs on roads.
+
+This could be a cost-effective way to do asset-management or damage-assessment.
+
+<img src=https://miro.medium.com/max/2000/1*c3_VrAcMiaZplka4KRHgcQ.png alt="drawing" width="600"/>
 
 ***
 
