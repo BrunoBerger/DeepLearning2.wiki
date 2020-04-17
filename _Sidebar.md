@@ -1,8 +1,8 @@
 * [Home][home]
 ***
 * [Related Works][related]
-  * [Work 1][geoai]
-  * [Work 2][automaticDiscovery]
+  * [Sign Cartography][geoai]
+  * [Geotagging of Objects from Street View Imagery][automaticDiscovery]
 * [Requirements][req]
 * [Concept][concept]
 
