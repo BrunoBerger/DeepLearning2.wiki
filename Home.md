@@ -4,9 +4,9 @@ This is where you can find all the related infos and documents for my project
 
 #  Wiki Pages
 
-* [Related Works][related]
-* [Requirements][req]
-* [Concept][concept]
+1. [Related Works][related]
+2. [Requirements][req]
+3. [Concept][concept]
 
 [home]: https://github.com/BrunoBerger/DeepLearning2/wiki
 [related]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works
