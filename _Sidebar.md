@@ -1,8 +1,8 @@
 * [Home][home]
 ***
 * [Related Works][related]
-1. [Work 1][geoai]
-2. [Work 2][automaticDiscovery]
+  * [Work 1][geoai]
+  * [Work 2][automaticDiscovery]
 * [Requirements][req]
 * [Concept][concept]
 
