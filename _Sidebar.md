@@ -2,7 +2,7 @@
 ***
 * [Related Works][related]
 1. [Work 1][geoai]
-2. [Work 2][automaticDetection]
+2. [Work 2][automaticDiscovery]
 * [Requirements][req]
 * [Concept][concept]
 
@@ -10,7 +10,7 @@
 
 [related]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works
 [geoai]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/geoai
-[automaticDetection]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/automaticDetection
+[automaticDiscovery]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/automaticDiscovery
 
 [req]: https://github.com/BrunoBerger/DeepLearning2/wiki/Requirements
 
