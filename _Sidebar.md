@@ -9,8 +9,8 @@
 [home]: https://github.com/BrunoBerger/DeepLearning2/wiki
 
 [related]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works
-[geoai]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/geoai
-[automaticDiscovery]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/automaticDiscovery
+[geoai]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/#geoai
+[automaticDiscovery]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/#automaticDiscovery
 
 [req]: https://github.com/BrunoBerger/DeepLearning2/wiki/Requirements
 
