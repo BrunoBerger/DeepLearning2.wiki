@@ -3,6 +3,8 @@
 * [Related Works][related]
   * [Sign Cartography][geoai]
   * [Geotagging of Objects][automaticDiscovery]
+  * [Detection from a Drone][UAV]
+  * [Conclusion][conclusion]
 * [Requirements][req]
 * [Concept][concept]
 
@@ -11,6 +13,8 @@
 [related]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works
 [geoai]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/#geoai
 [automaticDiscovery]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/#automaticDiscovery
+[UAV]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/#UAV
+[conclusion]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/#conq 
 
 [req]: https://github.com/BrunoBerger/DeepLearning2/wiki/Requirements
 
