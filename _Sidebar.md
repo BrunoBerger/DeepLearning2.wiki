@@ -10,7 +10,7 @@
 
 [related]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works
 [geoai]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/geoai
-[automaticDetection]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/
+[automaticDetection]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/automaticDetection
 
 [req]: https://github.com/BrunoBerger/DeepLearning2/wiki/Requirements
 
