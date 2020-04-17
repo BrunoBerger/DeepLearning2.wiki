@@ -17,6 +17,7 @@ This could be a cost-effective way to do asset-management or damage-assessment.
 
 ***
 2. <a name="automaticDiscovery"></a>
+
 also 
 https://www.groundai.com/project/automatic-discovery-and-geotagging-of-objects-from-street-view-imagery/
 they
