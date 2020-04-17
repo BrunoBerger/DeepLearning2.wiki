@@ -1,4 +1,6 @@
-Welcome to the DeepLearning2 wiki!
+Welcome to the Wiki of my  Deep Learning 2 Project!
+
+<img src=https://user-images.githubusercontent.com/43641701/79596504-fdf5de80-80e0-11ea-82bc-31282ef4ea1c.png width="800"/>
 
 This is where you can find all the related infos and documents for my project
 
