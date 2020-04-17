@@ -2,7 +2,7 @@
 ***
 * [Related Works][related]
   * [Sign Cartography][geoai]
-  * [Geotagging of Objects from Street View Imagery][automaticDiscovery]
+  * [Geotagging of Objects][automaticDiscovery]
 * [Requirements][req]
 * [Concept][concept]
 
