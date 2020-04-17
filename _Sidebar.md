@@ -1,4 +1,3 @@
-#  Content
 * [Home][home]
 ***
 * [Related Works][related]
