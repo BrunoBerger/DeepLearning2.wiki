@@ -46,4 +46,4 @@ https://www.researchgate.net/publication/334551727_Detection_Tracking_and_Geoloc
 ***
 4. Conclusion <a name="conq"></a>
 
-(what I will try to use in my project)
+Most projects that I came across used the YOLOv3-model and used pyhton as their language
