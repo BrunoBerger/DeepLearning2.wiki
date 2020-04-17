@@ -33,3 +33,12 @@ Their triangulation method achieved higher precision than the usual method.
 This is again not in real time, but nonetheless potentially usefull for real-time-operation.
 
 https://www.groundai.com/project/automatic-discovery-and-geotagging-of-objects-from-street-view-imagery/
+
+***
+3. Detection and tracking using a drone <a name="UAV"></a>
+
+The researchers from Wuhan University tried to mitigate the problems that arise when doing object-detection from afar.
+
+<img src=https://www.researchgate.net/publication/334551727/figure/fig7/AS:782177398714371@1563497032368/Some-small-vehicle-detection-results-using-YOLOv3.png width="600"/>
+
+https://www.researchgate.net/publication/334551727_Detection_Tracking_and_Geolocation_of_Moving_Vehicle_from_UAV_Using_Monocular_Camera
