@@ -9,9 +9,12 @@ They used existing videos and images from Mobile Mapping Systems[MMS],
 like Google Street View or Open Street Map,
 to detect signs on roads.
 
+<img src=https://miro.medium.com/max/2000/1*c3_VrAcMiaZplka4KRHgcQ.png alt="drawing" width="550"/>
+
 This could be a cost-effective way to do asset-management or damage-assessment.
 
-<img src=https://miro.medium.com/max/2000/1*c3_VrAcMiaZplka4KRHgcQ.png alt="drawing" width="600"/>
+The main difference is of course the lack of real-time operation.
+But the methods used to enhance the sign detection could also be applied in a projekt like mine.
 
 https://medium.com/geoai/road-feature-detection-geotagging-600ea03f9a8
 
