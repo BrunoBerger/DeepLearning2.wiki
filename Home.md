@@ -4,11 +4,18 @@ This is where you can find all the related infos and documents for my project
 
 #  Wiki Pages
 
-1. [Related Works][related]
-2. [Requirements][req]
-3. [Concept][concept]
+* [Related Works][related]
+  * [Work 1][geoai]
+  * [Work 2][automaticDiscovery]
+* [Requirements][req]
+* [Concept][concept]
 
 [home]: https://github.com/BrunoBerger/DeepLearning2/wiki
+
 [related]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works
+[geoai]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/#geoai
+[automaticDiscovery]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/#automaticDiscovery
+
 [req]: https://github.com/BrunoBerger/DeepLearning2/wiki/Requirements
+
 [concept]: https://github.com/BrunoBerger/DeepLearning2/wiki/Concept
