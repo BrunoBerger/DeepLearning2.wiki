@@ -1,4 +1,4 @@
-* [Startpage][home]
+* [Home][home]
 ***
 * [Related Works][related]
 * [Requirements][req]
