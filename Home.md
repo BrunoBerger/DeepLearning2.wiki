@@ -5,8 +5,8 @@ This is where you can find all the related infos and documents for my project
 #  Wiki Pages
 
 * [Related Works][related]
-  * [Work 1][geoai]
-  * [Work 2][automaticDiscovery]
+  * [Sign Cartography][geoai]
+  * [Geotagging of Objects][automaticDiscovery]
 * [Requirements][req]
 * [Concept][concept]
 
