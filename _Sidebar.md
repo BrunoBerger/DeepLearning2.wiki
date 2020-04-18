@@ -1,5 +1,6 @@
 * [Home][home]
 ***
+* [Goal][goal]
 * [Related Works][related]
   * [Sign Cartography][geoai]
   * [Geotagging of Objects][automaticDiscovery]
@@ -8,7 +9,10 @@
 * [Requirements][req]
 * [Concept][concept]
 
+
 [home]: https://github.com/BrunoBerger/DeepLearning2/wiki
+
+[goal]: https://github.com/BrunoBerger/DeepLearning2/wiki/Goal
 
 [related]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works
 [geoai]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/#geoai
