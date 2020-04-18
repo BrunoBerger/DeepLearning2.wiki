@@ -6,6 +6,7 @@ This is where you can find all the related infos and documents for my project
 
 #  Wiki Pages
 
+* [Goal][goal]
 * [Related Works][related]
   * [Sign Cartography][geoai]
   * [Geotagging of Objects][automaticDiscovery]
@@ -14,7 +15,10 @@ This is where you can find all the related infos and documents for my project
 * [Requirements][req]
 * [Concept][concept]
 
+
 [home]: https://github.com/BrunoBerger/DeepLearning2/wiki
+
+[goal]: https://github.com/BrunoBerger/DeepLearning2/wiki/Goal
 
 [related]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works
 [geoai]: https://github.com/BrunoBerger/DeepLearning2/wiki/Related-Works/#geoai
