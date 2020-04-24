@@ -37,9 +37,14 @@
     <td>A detected Object shall be saved with the current Timestamp of the system</td>
   </tr>
   <tr>
+    <td>Safety</td>
+    <td>S1</td>
+    <td>The user gets a warning if Object Detection has an Error</td>
+  </tr>
+  <tr>
     <td rowspan="5">General</td>
     <td>R1</td>
-    <td>The Positions of detected objects shall be displayed on a map</td>
+    <td>Detected Objects can be visualised on a map</td>
   </tr>
   <tr>
     <td>R2</td>
@@ -56,10 +61,5 @@
   <tr>
     <td>R3.2</td>
     <td>The live video has to be above 20 frames per second</td>
-  </tr>
-  <tr>
-    <td>Safety</td>
-    <td>S1</td>
-    <td>The user has to warned if Object Detection is not working</td>
   </tr>
 </table>
