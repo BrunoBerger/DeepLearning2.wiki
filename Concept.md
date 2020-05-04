@@ -31,6 +31,8 @@ The style will be similar to this: <br/>
 The user can export the gatherd data as a file.
 A possible file type could be [.csv][CSV]
 
+#
+<sub><sup>Concept may change in the future ;)</sup></sub>
 
 [CSV]: https://tools.ietf.org/html/rfc4180.html
 [GPS]: https://www.u-blox.com/en/product/neo-6-series?lang=de
